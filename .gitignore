@@ -1,0 +1,12 @@
+# Local database credentials (never commit to GitHub)
+db.properties
+
+# Compiled Java output
+out/
+*.class
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
